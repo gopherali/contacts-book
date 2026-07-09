@@ -1,7 +1,7 @@
 
 ---
 
-# 2. Contact Book Project
+#  Contact Book Project
 
 **Repository name suggestion:**
 `python-contact-book`
